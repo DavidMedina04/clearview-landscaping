@@ -67,7 +67,18 @@ const featuredProjectScopes: Record<string, string> = {
 function Hero() {
   return (
     <section className="hero" id="home" aria-labelledby="hero-heading">
-      <Image src="/clearview-hero-completed.png" alt="Completed Southern California backyard with stone pavers, outdoor kitchen, fire feature, and water-wise planting" fill priority sizes="100vw" className="hero-image" />
+      <video
+        className="hero-video"
+        src="/homepage-hero-optimized.mp4"
+        poster="/clearview-hero-completed.png"
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        aria-hidden="true"
+        tabIndex={-1}
+      />
       <div className="hero-shade" />
       <SiteHeader />
       <div className="hero-content page-shell">
